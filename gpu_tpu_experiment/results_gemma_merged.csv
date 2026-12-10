@@ -1,0 +1,3 @@
+device,platform,batch_size,max_length,epochs,training_time_s,epoch_time_s,peak_memory_gb
+Tesla T4,gpu,1,512,1,18195.901906346,18195.901906346,4.005887488
+TPU v5 lite,tpu,1,512,1,1497.001018003,1497.001018003,3.008664576
