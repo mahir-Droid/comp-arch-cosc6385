@@ -1,0 +1,17 @@
+spectre.c: In function ‘readMemoryByte’:
+spectre.c:90:25: warning: pointer targets in passing argument 1 of ‘__rdtscp’ differ in signedness [-Wpointer-sign]
+       time1 = __rdtscp( & junk); /* READ TIMER */
+                         ^
+In file included from /usr/lib/gcc/x86_64-linux-gnu/5/include/x86intrin.h:27:0,
+                 from spectre.c:8:
+/usr/lib/gcc/x86_64-linux-gnu/5/include/ia32intrin.h:112:1: note: expected ‘unsigned int *’ but argument is of type ‘int *’
+ __rdtscp (unsigned int *__A)
+ ^
+spectre.c:92:25: warning: pointer targets in passing argument 1 of ‘__rdtscp’ differ in signedness [-Wpointer-sign]
+       time2 = __rdtscp( & junk) - time1; /* READ TIMER & COMPUTE ELAPSED TIME */
+                         ^
+In file included from /usr/lib/gcc/x86_64-linux-gnu/5/include/x86intrin.h:27:0,
+                 from spectre.c:8:
+/usr/lib/gcc/x86_64-linux-gnu/5/include/ia32intrin.h:112:1: note: expected ‘unsigned int *’ but argument is of type ‘int *’
+ __rdtscp (unsigned int *__A)
+ ^
